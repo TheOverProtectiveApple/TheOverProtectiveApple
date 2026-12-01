@@ -34,7 +34,7 @@ Experimenting with AI agents and the increasingly blurry line between building s
 
 ♻️🕹️ **[Sustainability Game](https://sustainabilitygame.asomewhatshady.website)**
 
-Turning sustainability trade-offs into competitive multiplayer chaos. Developed for my wonderful [Systems Design Engineering Professor Mother](https://uwaterloo.ca/systems-design-engineering/profile/rroufail)) who I'm incredibly proud of.
+Turning sustainability trade-offs into competitive multiplayer chaos. Developed for my wonderful Systems Design Engineering Professor [Mother](https://uwaterloo.ca/systems-design-engineering/profile/rroufail) who I'm incredibly proud of.
 
 --
 
@@ -63,7 +63,7 @@ Technology agnostic. Emotionally attached to none of my dependencies.
 
 I swear by [CMUX](https://github.com/manaflow-ai/cmux).
 
-> I got opinions, like why use cross platform technologies in the age of agentic coding??? You wanna debug that bridge because I dont.
+> I got opinions, like why use cross platform technologies in the age of agentic development??? You wanna debug that bridge? Because I dont.
 
 ---
 
@@ -83,7 +83,7 @@ I swear by [CMUX](https://github.com/manaflow-ai/cmux).
 ```mermaid
 flowchart TD
     CAT["🐈 My Cat<br/>Supreme Executive Authority"]
-    ME["Me<br/>Employee Number Zero"]
+    ME["Me"]
     AGENTS["An army of AI agents"]
     IDEAS["Questionable ideas"]
 
