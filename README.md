@@ -43,11 +43,27 @@ Turning sustainability trade-offs into competitive multiplayer chaos. Developed 
 Technology agnostic. Emotionally attached to none of my dependencies.
 
 <p>
-  <img alt="AI and agents" src="https://img.shields.io/badge/AI_%26_Agents-experimenting-7C3AED?style=for-the-badge" />
-  <img alt="Systems thinking" src="https://img.shields.io/badge/Systems-thinking-2563EB?style=for-the-badge" />
-  <img alt="Prototyping" src="https://img.shields.io/badge/Prototyping-chronically_building-059669?style=for-the-badge" />
-  <img alt="Architecture" src="https://img.shields.io/badge/Architecture-opinionated-FACC15?style=for-the-badge" />
+  <img alt="Swift" src="https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white" />
+  <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" />
+  <img alt="Ruby" src="https://img.shields.io/badge/Ruby-CC342D?style=for-the-badge&logo=ruby&logoColor=white" />
+  <img alt="Rails" src="https://img.shields.io/badge/Rails-D30001?style=for-the-badge&logo=rubyonrails&logoColor=white" />
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img alt="Rust" src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" />
+  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img alt="Cloudflare" src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" />
+  <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
+  <img alt="SwiftUI" src="https://img.shields.io/badge/SwiftUI-007AFF?style=for-the-badge&logo=swift&logoColor=white" />
+  <img alt="Jetpack Compose" src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white" />
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+  <img alt="DigitalOcean" src="https://img.shields.io/badge/DigitalOcean-0080FF?style=for-the-badge&logo=digitalocean&logoColor=white" />
+  <img alt="Claude Code" src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge" />
+  <img alt="Antigravity & Gemini" src="https://img.shields.io/badge/Antigravity_%26_Gemini-8E75B2?style=for-the-badge" />
+  <img alt="Codex" src="https://img.shields.io/badge/Codex-18181B?style=for-the-badge" />
 </p>
+
+I swear by [CMUX](https://github.com/manaflow-ai/cmux).
+
+> I got opinions, like why use cross platform technologies in the age of agentic coding??? You wanna debug that bridge because I dont.
 
 ---
 
