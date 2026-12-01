@@ -8,7 +8,7 @@
 
 My name is Shady Roufail. I am the lucky son to two fantastically accomplished and beautiful human beings, [Adel Roufail](https://ca.linkedin.com/in/adel-roufail-p-eng-🇪🇬-197b505b), P.Eng @ the City of Toronto, ensuring your major roads dont have potholes; and [Reem Roufail](https://ca.linkedin.com/in/reem-adel-roufail-p-eng-56138512), Prof @ SYDE, University of Waterloo, managing the fallout of group projects gone sideways.
 
-I have a degree from Waterloo in Business & Political Science. I got into software via informal and highly questionable life choices, and entrepreneurship becuase I enjoy sadistic living.
+**I have a degree from Waterloo in Business & Political Science.** I got into software via informal and highly questionable life choices, and entrepreneurship becuase I enjoy sadistic living.
 
 I have an unhealthy obsession with how systems work — digital systems, socio-political systems, economic systems... 
 
