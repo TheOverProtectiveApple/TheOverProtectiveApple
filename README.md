@@ -26,11 +26,11 @@ Making social resources easier to discover. Developed for [CAAT](https://caat.li
 
 **Civ 5 Intelligence**
 
-Playing Civ wasn't enough. I needed to know if LLM's could properly understand a lobby.
+Playing Civ wasn't enough. I needed to know if LLM's could properly understand a lobby. They can't. Well, not easily. I'll return to this eventually.
 
 **[OverProtectiveAgents](https://github.com/TheOverProtectiveApple/OverProtectiveAgents)**
 
-Experimenting with AI agents and the increasingly blurry line between building software and orchestrating it.
+Experimenting with AI agents and the increasingly blurry line between building software and orchestrating it. Currrently private, I promise to open source, eventually.
 
 **[Sustainability Game](https://sustainabilitygame.asomewhatshady.website)**
 
