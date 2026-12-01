@@ -1,6 +1,6 @@
 <div align="center">
-  <img alt="A SOMEWHAT SHADY HUMAN. — Professionally curious. Chronically building." src="https://img.shields.io/badge/A_SOMEWHAT_SHADY_HUMAN.-FACC15?style=for-the-badge&labelColor=18181B" />
-  <br><strong>Chronically Curious. Chronically Building..</strong><br><br>
+  <img src="assets/profile-header.svg" alt="A SOMEWHAT SHADY HUMAN. — Chronically Curious. Chronically Building." width="100%" />
+  <br><br>
   🇪🇬 Born along the Nile · 🇨🇦 Dwelling near the St. Laurence · 🍎 The Overprotective Apple
 </div>
 
