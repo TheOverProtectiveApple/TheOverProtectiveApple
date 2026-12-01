@@ -1,14 +1,14 @@
 <div align="center">
   <img src="assets/profile-header.svg" alt="A SOMEWHAT SHADY HUMAN. — Chronically Curious. Chronically Building." width="100%" />
   <br><br>
-  🇪🇬 Born along the Nile · 🇨🇦 Dwelling near the St. Laurence · 🍎 The Overprotective Apple
+  🇪🇬 Born along the Nile · 🇨🇦 Dwelling near the St. Lawrence · 🍎 The Overprotective Apple
 </div>
 
 # Hello, World.
 
-My name is Shady Roufail. I am the lucky son to two fantastically accomplished and beautiful human beings, [Adel Roufail](https://ca.linkedin.com/in/adel-roufail-p-eng-🇪🇬-197b505b), P.Eng @ the City of Toronto, ensuring your major roads dont have potholes; and [Reem Roufail](https://ca.linkedin.com/in/reem-adel-roufail-p-eng-56138512), Prof @ SYDE, University of Waterloo, managing the fallout of group projects gone sideways.
+My name is Shady Roufail. I am the lucky son to two fantastically accomplished and beautiful human beings, [Adel Roufail](https://ca.linkedin.com/in/adel-roufail-p-eng-🇪🇬-197b505b), P.Eng @ the City of Toronto, ensuring your major roads don't have potholes; and [Reem Roufail](https://ca.linkedin.com/in/reem-adel-roufail-p-eng-56138512), Prof @ SYDE, University of Waterloo, managing the fallout of group projects gone sideways.
 
-**I have a degree from Waterloo in Business & Political Science.** I got into software via informal and highly questionable life choices, and entrepreneurship becuase I enjoy sadistic living.
+**I have a degree from Waterloo in Business & Political Science.** I got into software via informal and highly questionable life choices, and entrepreneurship because I enjoy sadistic living.
 
 I have an unhealthy obsession with how systems work — digital systems, socio-political systems, economic systems... 
 
@@ -26,19 +26,19 @@ Making pharmacy infrastructure a slightly less prehistoric. Undergoing massive r
 
 Making social resources easier to discover. Developed for [CAAT](https://caat.link), inshallah they'll migrate this onto their own website one day.
 
-This website is far more involved than first glance gives it credit. There's an entire agentic fetching system that feeds into a master source of truth, of which the website pulls all its data. The PDFs in the about section are programatically generated from said source of truth.
+This website is far more involved than first glance gives it credit. There's an entire agentic fetching system that feeds into a master source of truth, of which the website pulls all its data. The PDFs in the about section are programmatically generated from said source of truth.
 
 🎮🤖 **Civ 5 Intelligence**
 
-Playing Civ wasn't enough. I needed to know if LLM's could properly understand a lobby. They can't. Well, not easily. I'll return to this eventually.
+Playing Civ wasn't enough. I needed to know if LLMs could properly understand a lobby. They can't. Well, not easily. I'll return to this eventually.
 
 🧑‍💼🧑‍💻 **[OverProtectiveAgents](https://github.com/TheOverProtectiveApple/OverProtectiveAgents)**
 
-Experimenting with AI agents and the increasingly blurry line between building software and orchestrating it. Currrently private, I promise to open source, eventually.
+Experimenting with AI agents and the increasingly blurry line between building software and orchestrating it. Currently private, I promise to open source, eventually.
 
 ♻️🕹️ **[Sustainability Game](https://sustainabilitygame.asomewhatshady.website)**
 
-Turning sustainability trade-offs into competitive multiplayer chaos. Developed for my wonderful Systems Design Engineering Professor [Mother](https://uwaterloo.ca/systems-design-engineering/profile/rroufail)
+Turning sustainability trade-offs into competitive multiplayer chaos. Developed for my wonderful Systems Design Engineering Professor [Mother](https://uwaterloo.ca/systems-design-engineering/profile/rroufail).
 
 🛠️💻 **Toolswift**
 
@@ -48,7 +48,7 @@ I occasionally pop my head over at [Toolswift](https://www.toolswift.ai) and hel
 
 A Utah-based dating app founded by Iris Dating LLC, [Pear](https://peardating.org) is a project I'm really excited to see get off the ground. I helped with product & engineering direction in September of 2026, creating a development & spec sheet ledger to give Iris Dating leadership clarity on next steps.
 
---
+---
 
 ## 🧰 Weapons of mass construction
 
@@ -75,14 +75,14 @@ Technology agnostic. Emotionally attached to none of my dependencies.
 
 I swear by [CMUX](https://github.com/manaflow-ai/cmux).
 
-> I got opinions, like why use cross platform technologies in the age of agentic development??? You wanna debug that bridge? Because I dont.
+> I got opinions, like why use cross-platform technologies in the age of agentic development??? You wanna debug that bridge? Because I don't.
 
 ---
 
 ## 🧠 Frequently occupying my brain
 
 - Agentic architectures, orchestration, the latest LLM drops, and how to not get my Google account banned with Gemini usage
-- Geopolitics and state-based competiton
+- Geopolitics and state-based competition
 - Building businesses from absolutely nothing
 - Turning fragmented information into useful intelligence
 - Civilization, the game. Not 7 though.
