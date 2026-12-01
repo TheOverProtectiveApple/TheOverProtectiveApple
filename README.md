@@ -16,23 +16,23 @@ Very occasionally, I do something productive with that fascination.
 
 ## 🛠️ Things I've inflicted upon the world
 
-🧑‍⚕️💊**[pharmacyXchange](https://pharmacyxchange.ca)**
+🧑‍⚕️💊 **[pharmacyXchange](https://pharmacyxchange.ca)**
 
 Making pharmacy infrastructure a slightly less prehistoric.
 
-🌈🧭**[Rainbow Roadmap](https://rainbowroadmap.asomewhatshady.website)**
+🌈🧭 **[Rainbow Roadmap](https://rainbowroadmap.asomewhatshady.website)**
 
 Making social resources easier to discover. Developed for [CAAT](https://caat.link), inshallah they'll migrate this onto their own website one day 
 
-🎮🤖**Civ 5 Intelligence**
+🎮🤖 **Civ 5 Intelligence**
 
 Playing Civ wasn't enough. I needed to know if LLM's could properly understand a lobby. They can't. Well, not easily. I'll return to this eventually.
 
-🧑‍💼🧑‍💻**[OverProtectiveAgents](https://github.com/TheOverProtectiveApple/OverProtectiveAgents)**
+🧑‍💼🧑‍💻 **[OverProtectiveAgents](https://github.com/TheOverProtectiveApple/OverProtectiveAgents)**
 
 Experimenting with AI agents and the increasingly blurry line between building software and orchestrating it. Currrently private, I promise to open source, eventually.
 
-♻️🕹️**[Sustainability Game](https://sustainabilitygame.asomewhatshady.website)**
+♻️🕹️ **[Sustainability Game](https://sustainabilitygame.asomewhatshady.website)**
 
 Turning sustainability trade-offs into competitive multiplayer chaos. Developed for my wonderful [Systems Design Engineering Professor Mother](https://uwaterloo.ca/systems-design-engineering/profile/rroufail)) who I'm incredibly proud of.
 
