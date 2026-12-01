@@ -6,7 +6,9 @@
 
 # Hello, World.
 
-Business & Political Scientist by formal education. Got into software via informal and highly questionable life choices. Entrepreneurship becuase I enjoy sadistic living.
+My name is Shady Roufail. I am the lucky son to two fantastically accomplished and beautiful human beings, [Adel Roufail](https://ca.linkedin.com/in/adel-roufail-p-eng-🇪🇬-197b505b), P.Eng @ the City of Toronto, ensuring your major roads dont have potholes; and [Reem Roufail](https://ca.linkedin.com/in/reem-adel-roufail-p-eng-56138512), Prof @ SYDE, University of Waterloo, managing the fallout of group projects gone sideways.
+
+I have a degree from Waterloo in Business & Political Science. I got into software via informal and highly questionable life choices, and entrepreneurship becuase I enjoy sadistic living.
 
 I have an unhealthy obsession with how systems work — digital sytems, socio-political systems, economic systems... 
 
@@ -18,11 +20,13 @@ Very occasionally, I do something productive with that fascination.
 
 🧑‍⚕️💊 **[pharmacyXchange](https://pharmacyxchange.ca)**
 
-Making pharmacy infrastructure a slightly less prehistoric.
+Making pharmacy infrastructure a slightly less prehistoric. Undergoing massive rebranding & a pivot. Stay tuned.
 
 🌈🧭 **[Rainbow Roadmap](https://rainbowroadmap.asomewhatshady.website)**
 
-Making social resources easier to discover. Developed for [CAAT](https://caat.link), inshallah they'll migrate this onto their own website one day 
+Making social resources easier to discover. Developed for [CAAT](https://caat.link), inshallah they'll migrate this onto their own website one day.
+
+This website is actaully far more involved than first glance gives it credit. There's an entire agentic fetching system that feeds into a master source of truth, of which the website pulls all its data. The PDFs in the about section are programatically generated from said source of truth.
 
 🎮🤖 **Civ 5 Intelligence**
 
@@ -34,7 +38,15 @@ Experimenting with AI agents and the increasingly blurry line between building s
 
 ♻️🕹️ **[Sustainability Game](https://sustainabilitygame.asomewhatshady.website)**
 
-Turning sustainability trade-offs into competitive multiplayer chaos. Developed for my wonderful Systems Design Engineering Professor [Mother](https://uwaterloo.ca/systems-design-engineering/profile/rroufail) who I'm incredibly proud of.
+Turning sustainability trade-offs into competitive multiplayer chaos. Developed for my wonderful Systems Design Engineering Professor [Mother](https://uwaterloo.ca/systems-design-engineering/profile/rroufail)
+
+🛠️💻 **Toolswift**
+
+I occasionally pop my head over at [Toolswift](https://www.toolswift.ai) and help out with their agentic roadmap, debugging, and harassing their CEO over business directions and decisions. Wonderful people, if you own a hardware store you should check them out.
+
+🍐🧑‍❤️‍🧑 **PearDating**
+
+A Utah-based dating app founded by Iris Dating LLC, [Pear](https://peardating.org) is a project I'm really excited to see get off the ground. I helped with product & engineering direction in September of 2026, creating a development & spec sheet ledger to give Iris Dating leadership clarity on next steps.
 
 --
 
@@ -102,7 +114,7 @@ flowchart TD
 ---
 
 <div align="center">
-  <strong>Come destroy some astroids with my cat.</strong><br>
+  <strong>Come destroy some asteroids with my cat.</strong><br>
   <a href="https://asomewhatshady.website">asomewhatshady.website</a><br><br>
   🚨Everything is a work in progress. Including me.🚨
 </div>
