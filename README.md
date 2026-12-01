@@ -26,7 +26,7 @@ Making pharmacy infrastructure a slightly less prehistoric. Undergoing massive r
 
 Making social resources easier to discover. Developed for [CAAT](https://caat.link), inshallah they'll migrate this onto their own website one day.
 
-This website is actaully far more involved than first glance gives it credit. There's an entire agentic fetching system that feeds into a master source of truth, of which the website pulls all its data. The PDFs in the about section are programatically generated from said source of truth.
+This website is far more involved than first glance gives it credit. There's an entire agentic fetching system that feeds into a master source of truth, of which the website pulls all its data. The PDFs in the about section are programatically generated from said source of truth.
 
 🎮🤖 **Civ 5 Intelligence**
 
@@ -42,7 +42,7 @@ Turning sustainability trade-offs into competitive multiplayer chaos. Developed 
 
 🛠️💻 **Toolswift**
 
-I occasionally pop my head over at [Toolswift](https://www.toolswift.ai) and help out with their agentic roadmap, debugging, and harassing their CEO over business directions and decisions. Wonderful people, if you own a hardware store you should check them out.
+I occasionally pop my head over at [Toolswift](https://www.toolswift.ai) and help out with their agentic roadmap, debugging, and harassing their CEO over business decisions. Wonderful people, if you own a hardware store you should check them out.
 
 🍐🧑‍❤️‍🧑 **PearDating**
 
@@ -81,8 +81,8 @@ I swear by [CMUX](https://github.com/manaflow-ai/cmux).
 
 ## 🧠 Frequently occupying my brain
 
-- Agentic architectures
-- Geopolitics and institutional design
+- Agentic architectures, orchestration, the latest LLM drops, and how to not get my Google account banned with Gemini usage
+- Geopolitics and state-based competiton
 - Building businesses from absolutely nothing
 - Turning fragmented information into useful intelligence
 - Civilization, the game. Not 7 though.
