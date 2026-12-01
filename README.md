@@ -53,12 +53,12 @@ Technology agnostic. Emotionally attached to none of my dependencies.
 
 ## 🧠 Frequently occupying my brain
 
-- Agentic architectures & artificial intelligence
+- Agentic architectures
 - Geopolitics and institutional design
 - Building businesses from absolutely nothing
 - Turning fragmented information into useful intelligence
-- Civilization
-- Whatever rabbit hole I discovered approximately 20 minutes ago
+- Civilization, the game. Not 7 though.
+- Whatever rabbit hole I discovered ~20 minutes ago
 
 ---
 
