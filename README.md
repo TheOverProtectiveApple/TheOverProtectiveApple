@@ -1,35 +1,32 @@
 <div align="center">
-  <table>
-    <tr>
-      <td align="center" bgcolor="#FACC15">
-        <h1>A SOMEWHAT<br>SHADY HUMAN.</h1>
-        <strong>Professionally curious. Chronically building.</strong>
-      </td>
-    </tr>
-  </table>
-
-  🇪🇬 Egyptian · 🇨🇦 Canadian · 🍎 Overprotective Apple
+  <img alt="A SOMEWHAT SHADY HUMAN. — Professionally curious. Chronically building." src="https://img.shields.io/badge/A_SOMEWHAT_SHADY_HUMAN.-FACC15?style=for-the-badge&labelColor=18181B" />
+  <br><strong>Chronically Curious. Chronically Building..</strong><br><br>
+  🇪🇬 Born along the Nile · 🇨🇦 Dwelling near the St. Laurence · 🍎 The Overprotective Apple
 </div>
 
-# Well, hello there.
+# Hello, World.
 
-Political scientist by education. Software engineer by questionable life choices. Entrepreneur because apparently I enjoy hard mode.
+Business & Political Scientist by formal education. Got into software via informal and highly questionable life choices. Entrepreneurship becuase I enjoy sadistic living.
 
-I have an unhealthy fascination with how systems work — whether they're software architectures, economies, governments or the geopolitical situation in a Civilization lobby.
+I have an unhealthy obsession with how systems work — digital sytems, socio-political systems, economic systems... 
 
-Occasionally, I do something productive with that fascination.
+Very occasionally, I do something productive with that fascination.
 
 ---
 
 ## 🛠️ Things I've inflicted upon the world
 
-**[pharmacyX](https://pharmacyxchange.ca)**
+**[pharmacyXchange](https://pharmacyxchange.ca)**
 
-Making pharmacy infrastructure a little less prehistoric.
+Making pharmacy infrastructure a slightly less prehistoric.
 
-**Civ Intelligence**
+**[Rainbow Roadmap](https://rainbowroadmap.asomewhatshady.website)**
 
-Because apparently playing Civilization wasn't enough. I needed geopolitical intelligence briefings too.
+Making social resources easier to discover. Developed for [CAAT](https://caat.link), inshallah they'll migrate this onto their own website one day 
+
+**Civ 5 Intelligence**
+
+Playing Civ wasn't enough. I needed to know if LLM's could properly understand a lobby.
 
 **[OverProtectiveAgents](https://github.com/TheOverProtectiveApple/OverProtectiveAgents)**
 
@@ -37,17 +34,13 @@ Experimenting with AI agents and the increasingly blurry line between building s
 
 **[Sustainability Game](https://sustainabilitygame.asomewhatshady.website)**
 
-Turning sustainability trade-offs into competitive multiplayer chaos.
+Turning sustainability trade-offs into competitive multiplayer chaos. Developed for my wonderful [Systems Design Engineering Professor Mother](https://uwaterloo.ca/systems-design-engineering/profile/rroufail)) who I'm incredibly proud of.
 
-**[Rainbow Roadmap](https://rainbowroadmap.asomewhatshady.website)**
-
-Making social resources easier to discover. Technology doing something genuinely useful for once.
-
----
+--
 
 ## 🧰 Weapons of mass construction
 
-Technology agnostic. Opinionated about architecture. Emotionally attached to none of my dependencies.
+Technology agnostic. Emotionally attached to none of my dependencies.
 
 <p>
   <img alt="AI and agents" src="https://img.shields.io/badge/AI_%26_Agents-experimenting-7C3AED?style=for-the-badge" />
