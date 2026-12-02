@@ -38,7 +38,7 @@ Experimenting with AI agents and the increasingly blurry line between building s
 
 ♻️🕹️ **[Sustainability Game](https://sustainabilitygame.asomewhatshady.website)**
 
-Turning sustainability trade-offs into competitive multiplayer chaos. Developed for my wonderful Systems Design Engineering Professor [Mother](https://uwaterloo.ca/systems-design-engineering/profile/rroufail).
+Turning sustainability trade-offs into a competitive multiplayer game. Developed for my wonderful Systems Design Engineering Professor [Mother](https://uwaterloo.ca/systems-design-engineering/profile/rroufail).
 
 🛠️💻 **Toolswift**
 
@@ -83,8 +83,8 @@ I swear by [CMUX](https://github.com/manaflow-ai/cmux).
 
 - Agentic architectures, orchestration, the latest LLM drops, and how to not get my Google account banned with Gemini usage
 - Geopolitics and state-based competition
-- Building businesses from absolutely nothing
-- Turning fragmented information into useful intelligence
+- Interrogating pharmacists about their workflows and problem areas
+- Digitizing things that should have probably stayed retro 
 - Civilization, the game. Not 7 though.
 - Whatever rabbit hole I discovered ~20 minutes ago
 
