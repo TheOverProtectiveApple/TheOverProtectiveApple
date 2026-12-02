@@ -20,7 +20,7 @@ Very occasionally, I do something productive with that fascination.
 
 🧑‍⚕️💊 **[pharmacyXchange](https://pharmacyxchange.ca)**
 
-Making pharmacy infrastructure a slightly less prehistoric. This is my flagship project that takes 90% of my waking hours. Are you a pharmacist? Let's get in touch shady@pharmacyxchange.ca
+Making pharmacy infrastructure marginally less prehistoric. This is my flagship project that takes 90% of my waking hours. Are you a pharmacist? Let's get in touch shady@pharmacyxchange.ca
 
 🌈🧭 **[Rainbow Roadmap](https://rainbowroadmap.asomewhatshady.website)**
 
