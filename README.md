@@ -6,7 +6,7 @@
 
 # Hello, World.
 
-My name is Shady Roufail. I am the lucky son to two fantastically accomplished and beautiful human beings, [Adel Roufail](https://ca.linkedin.com/in/adel-roufail-p-eng-🇪🇬-197b505b), P.Eng @ the City of Toronto, ensuring your major roads don't have potholes; and [Reem Roufail](https://ca.linkedin.com/in/reem-adel-roufail-p-eng-56138512), Prof @ SYDE, University of Waterloo, managing the fallout of group projects gone sideways.
+My name is Shady Roufail. I am the lucky son to two fantastically accomplished and beautiful human beings, [Adel Roufail](https://ca.linkedin.com/in/adel-roufail-p-eng-🇪🇬-197b505b), P.Eng @ the City of Toronto, ensuring your major roads don't have potholes; and [Reem Roufail](https://ca.linkedin.com/in/reem-adel-roufail-p-eng-56138512), Prof @ SYDE, University of Waterloo, and is probably doing some sort of marking as we speak.
 
 **I have a degree from Waterloo in Business & Political Science.** I got into software via informal and highly questionable life choices, and entrepreneurship because I enjoy sadistic living.
 
