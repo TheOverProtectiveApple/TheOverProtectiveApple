@@ -52,7 +52,7 @@ A Utah-based dating app founded by Iris Dating LLC, [Pear](https://peardating.or
 
 ## 🧰 Weapons of mass construction
 
-Technology agnostic. Emotionally attached to none of my dependencies.
+Technology agnostic. I use whatever tools get the job done.
 
 <p>
   <img alt="Swift" src="https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white" />
