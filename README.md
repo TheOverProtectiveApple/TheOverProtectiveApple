@@ -20,7 +20,7 @@ Very occasionally, I do something productive with that fascination.
 
 🧑‍⚕️💊 **[pharmacyXchange](https://pharmacyxchange.ca)**
 
-Making pharmacy infrastructure a slightly less prehistoric. Undergoing massive rebranding & a pivot. Stay tuned.
+Making pharmacy infrastructure a slightly less prehistoric. This is my flagship project that takes 90% of my waking hours. Are you a pharmacist? Let's get in touch shady@pharmacyxchange.ca
 
 🌈🧭 **[Rainbow Roadmap](https://rainbowroadmap.asomewhatshady.website)**
 
@@ -117,4 +117,9 @@ flowchart TD
   <strong>Come destroy some asteroids with my cat.</strong><br>
   <a href="https://asomewhatshady.website">asomewhatshady.website</a><br><br>
   🚨Everything is a work in progress. Including me.🚨
+</div>
+
+---
+<div align="center">
+  Like what you see? Reach out: <strong>shadyroufail0083@gmail.com</strong>
 </div>
