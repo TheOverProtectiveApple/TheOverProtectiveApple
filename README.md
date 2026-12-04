@@ -48,7 +48,7 @@ I occasionally pop my head over at [Toolswift](https://www.toolswift.ai) and hel
 
 A Utah-based dating app founded by Iris Dating LLC, [Pear](https://peardating.org) is a project I'm really excited to see get off the ground. I helped with product & engineering direction in September of 2026, creating a development & spec sheet ledger to give Iris Dating leadership clarity on next steps.
 
-🚢⚓️ **[Tugboat](tugboat.net)**
+🚢⚓️ **[Tugboat](https://tugboat.net)**
 
 A personal website I made for a friend
 
