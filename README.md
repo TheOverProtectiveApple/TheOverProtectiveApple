@@ -32,7 +32,7 @@ This website is far more involved than first glance gives it credit. There's an 
 
 Playing Civ wasn't enough. I needed to know if LLMs could properly understand a lobby. They can't. Well, not easily. I'll return to this eventually.
 
-🧑‍💼🧑‍💻 **[OverProtectiveAgents](https://github.com/TheOverProtectiveApple/OverProtectiveAgents)**
+🧑‍💼🧑‍💻 **OverProtectiveAgents**
 
 Experimenting with AI agents and the increasingly blurry line between building software and orchestrating it. Currently private, I promise to open source, eventually.
 
