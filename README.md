@@ -1,7 +1,7 @@
 <div align="center">
   <img src="assets/profile-header.svg" alt="A SOMEWHAT SHADY HUMAN. — Chronically Curious. Chronically Building." width="100%" />
   <br><br>
-  🇪🇬 Born along the Nile · 🇨🇦 Dwelling near the St. Lawrence · 🍎 The Overprotective Apple
+  🇪🇬 Born along the Nile · 🇨🇦 Dwelling near the St. Lawrence
 </div>
 
 # Hello, World.
@@ -78,7 +78,7 @@ Technology agnostic. I use whatever tools get the job done.
   <img alt="Codex" src="https://img.shields.io/badge/Codex-18181B?style=for-the-badge" />
 </p>
 
-I swear by [CMUX](https://github.com/manaflow-ai/cmux).
+~~I swear by [CMUX](https://github.com/manaflow-ai/cmux).~~ New tool alert: [Rex is incredible](https://www.superlogical.com/rex). 
 
 > I got opinions, like why use cross-platform technologies in the age of agentic development??? You wanna debug that bridge? Because I don't.
 
